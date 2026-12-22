@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="accessibility_service_label">Jarvis Phone Control</string>
+    <string name="accessibility_service_description">Allows Jarvis to inspect the screen, tap, type, scroll, and press navigation keys when you ask. Never automates banking, payment, wallet, authenticator, or password-manager apps.</string>
+    <string name="notification_channel_name">Jarvis Voice Service</string>
+    <string name="notification_channel_description">Shows when Jarvis is listening for wake phrases or in a live voice session.</string>
+    <string name="notification_title">Jarvis Active</string>
+    <string name="notification_listening_wake">Listening for wake word</string>
+    <string name="notification_live_session">Live voice session active</string>
+    <string name="notification_idle">Standby</string>
+    <string name="action_stop">Stop</string>
+</resources>

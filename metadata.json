@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Strict monochrome native Android AI voice assistant powered by Gemini Live, offline Vosk wake word detection, a 700-dot Fibonacci 3D orb, and safe accessibility-based phone automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
